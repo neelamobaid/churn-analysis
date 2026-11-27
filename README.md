@@ -2,7 +2,7 @@
 
 **Course:** Introduction to Data Science (CSC-487), BSCS Semester 6, Fall 2026
 **Assignment:** No. 2 - Complex Computing Problem
-**Author:** <your name> (<your enrollment no.>)
+**Author:** Neelam Obaid (02-134241-064)
 **Instructor:** Soomal Fatima
 
 ## Project summary
@@ -16,8 +16,9 @@ single accuracy number.
 ## Dataset
 
 - **Name:** Telco Customer Churn (IBM sample dataset)
-- **Source:** <paste Kaggle / IBM URL here>
-- **License / usage terms:** <check and paste the license shown on the source page>
+- **Source:** https://www.kaggle.com/datasets/blastchar/telco-customer-churn
+(IBM sample dataset as hosted on Kaggle, accessed 27 Nov 2026)
+- **License / usage terms:** Kaggle lists "Data files © Original Authors". The data is not redistributed in this repository; it is used here only for coursework, and users should download it from the source link above.
 - **Unit of observation:** one customer
 - **Target:** `Churn` (Yes/No)
 
