@@ -138,4 +138,5 @@ Figures are in `figures/`.
 ## Links
 
 - PDF report: `reports/`
-- Demo video (3-5 min): <paste link>
+- Demo video (3-4 min): https://youtu.be/NKRb2g0ReaM
+
